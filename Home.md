@@ -26,5 +26,5 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 ## Código
 
-
+[Notebook](https://github.com/BI-2023-01/proyecto1/blob/main/analisisSentimientos.ipynb)
 
