@@ -20,8 +20,11 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 | Sergio | Documentación e informe | 1 hora |
 | Juan Diego | Video | 0.5 horas |
 
+## Informe
+
+[Informe](https://github.com/BI-2023-01/proyecto1/blob/main/proyecto1.pdf)
+
 ## Código
 
-[codigo en Jupyter](analisisSentimientos.ipynb)
 
 
