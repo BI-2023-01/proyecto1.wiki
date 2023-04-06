@@ -11,8 +11,13 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 | Integrante | Actividad | Tiempo |
 |-----------|-----------|-----------|
-| Juan Diego | Algoritmo Naive Bayes | 1 hora |
+| Juan Diego | Preprocesamiento | 3 horas |
+| Nathalia | Preprocesamiento | 3 horas |
+| Juan Diego | Algoritmo Naive Bayes | 2 horas |
 | Sergio | Algoritmo Random Forest | 1 hora |
-| Nathalia | Algoritmo KNN | 1 hora |
+| Nathalia | Algoritmo KNN | 3 horas |
+| Juan Diego | Análisis y conclusiones | 1 hora |
+
+
 
 
