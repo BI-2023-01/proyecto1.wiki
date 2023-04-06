@@ -17,6 +17,8 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 | Sergio | Algoritmo Random Forest | 1 hora |
 | Nathalia | Algoritmo KNN | 3 horas |
 | Juan Diego | Análisis y conclusiones | 1 hora |
+| Sergio | Documentación e informe | 1 hora |
+| Juan Diego | Video | 0.5 horas |
 
 
 
