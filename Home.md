@@ -28,3 +28,6 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 [Notebook](https://github.com/BI-2023-01/proyecto1/blob/main/analisisSentimientos.ipynb)
 
+## Video
+
+[Video](https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202310-44pma9b354htyill)
