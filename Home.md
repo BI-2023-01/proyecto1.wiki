@@ -9,9 +9,10 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 ## Registro de horas trabajadas
 
-| Intwgrante | Actividad | Tiempo |
+| Integrante | Actividad | Tiempo |
 |-----------|-----------|-----------|
-| Juan Diego | Celda 1-2 | Celda 1-3 |
-| Sergio | Celda 2-2 | Celda 2-3 |
-| Nathalia | 
+| Juan Diego | Algoritmo Naive Bayes | 1 hora |
+| Sergio | Algoritmo Random Forest | 1 hora |
+| Nathalia | Algoritmo KNN | 1 hora |
+
 
