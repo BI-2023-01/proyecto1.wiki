@@ -34,8 +34,7 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 ## Evidencias encuentro interdisciplinario
 
-![Captura de pantalla 2023-04-06 190714](https://user-images.githubusercontent.com/85660281/230515063-62ed8d91-e29f-4fce-b060-a5128f9e7d45.png)
+![1](https://user-images.githubusercontent.com/85660281/230515206-9db4019c-b688-436b-9c90-ed797bd68fd8.png)
 
-
-![Captura de pantalla 2023-04-06 190451](https://user-images.githubusercontent.com/85660281/230514993-83e57453-54b1-4fcb-938f-b0cff60c3a15.png)
+![2](https://user-images.githubusercontent.com/85660281/230515210-cdcb35b0-8f01-440a-a1ea-ae88b8dc5c1f.png)
 
