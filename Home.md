@@ -38,3 +38,14 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 
 ![2](https://user-images.githubusercontent.com/85660281/230515210-cdcb35b0-8f01-440a-a1ea-ae88b8dc5c1f.png)
 
+# Entrega 2
+
+## Informe
+
+## Codigo
+
+## Video
+https://youtu.be/Yljv1-GRHaw
+
+
+
