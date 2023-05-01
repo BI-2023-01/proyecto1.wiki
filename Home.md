@@ -44,6 +44,7 @@ Proyecto en ML de analisis de textos para clasificar comentarios de peliculas en
 [Proyecto1 - BI.pdf](https://github.com/BI-2023-01/proyecto1/files/11363334/Proyecto1.-.BI.pdf)
 
 ## Codigo
+https://github.com/BI-2023-01/proyecto1.git
 
 ## Video
 https://youtu.be/Yljv1-GRHaw
